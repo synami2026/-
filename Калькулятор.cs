@@ -37,7 +37,6 @@ namespace калькулятор
             }
         Console.WriteLine("Ответ: " + result);
 
-        // Объявление функции прямо внутри Main (слово static тут не нужно)
         void sum()
         {
             result = user_input1 + user_input2;
